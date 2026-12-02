@@ -352,7 +352,7 @@ Everything goes in `week10/` — see the [Submission Guide](../SUBMISSION_GUIDE.
 
 ## 13 · Checkpoint 2
 
-**Checkpoint 2 covers Weeks 8, 9 and 10**, and closes at **23:59 on Tuesday 1 December**. Classes continue next week as normal.
+**Checkpoint 2 covers Weeks 8, 9 and 10**, and closes at **23:59 on Tuesday 1 December**. **Week 11 has a short lecture and no lab** — the rest of the week is for finishing Weeks 8–10 and submitting Checkpoint 2.
 
 1. Tag your repository `cp2` and push the tag.
 2. Upload **one PDF per team** to iClass — a cover page listing **every member's name, student ID and GitHub username**, your Week 8–10 reports, and `model-spec.md`. An integrated report bringing the three weeks together is welcome, not required.
@@ -366,8 +366,8 @@ The full procedure is in [CHECKPOINT_SUBMISSION.md](../CHECKPOINT_SUBMISSION.md)
 
 ---
 
-## 14 · Next week
+## 14 · Week 12
 
 The camera finally comes out. Inference runs on the Pi Zero because it has to — a Pico cannot even hold an image — and you will measure what that costs compared with sending raw images somewhere else.
 
-**Check now that you have a camera cable that fits the Pi Zero.** The cable supplied with the camera module does not. Without the right one, next week cannot start.
+The camera connects to the Pi Zero with a **Pi Zero camera cable** — the cable supplied with the camera module does not fit.

@@ -1,6 +1,6 @@
 # Week 02 — One Node, No Network
 
-**In class:** 1 hour · **Outside class:** ~1 hour · **Covered by:** Checkpoint 1
+**Time:** about 2 hours, in two sittings · **Where:** anywhere with a table and a power outlet — see [LAB_SETUP.md](../LAB_SETUP.md) · **Covered by:** Checkpoint 1
 
 Nothing connects to anything else this week. Understand one process completely before making three of them argue.
 
@@ -21,10 +21,10 @@ Nothing connects to anything else this week. Understand one process completely b
 
 | Task | When | Budget |
 |---|---|---|
-| Flash firmware, REPL, blink | In class | ~20 min |
-| Temperature sensor reading | In class | ~30 min |
-| Loop-timing measurement | After class (runs unattended) | ~20 min of your time |
-| Model specification + write-up | After class | ~40 min |
+| Flash firmware, REPL, blink | Sitting 1 | ~20 min |
+| Temperature sensor reading | Sitting 1 | ~30 min |
+| Loop-timing measurement | Sitting 2 (runs unattended) | ~20 min of your time |
+| Model specification + write-up | Sitting 2 | ~40 min |
 | Ultrasonic sensor and divider | Optional | ~40 min |
 
 If something will not work, **stop and write down where you got to**. A clear account of an unresolved problem is worth marks; silence is not.

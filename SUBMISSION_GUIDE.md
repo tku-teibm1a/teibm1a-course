@@ -115,7 +115,7 @@ Your repository is reviewed four times. Between checkpoints you are expected to 
 | Health check | 4 | — | Not graded |
 | **CP1** | 7 | Weeks 2–6 | 14% |
 | **CP2** | 11 | Weeks 8–10 | 13% |
-| **CP3** | 13 | Weeks 11–13 | 13% |
+| **CP3** | 13 | Weeks 12–13 | 13% |
 | Final | 16 | Whole semester + showcase | Final project (40%) |
 
 The Week 4 health check exists to catch teams who are stuck or who have not started. It costs you nothing and may save you a great deal.

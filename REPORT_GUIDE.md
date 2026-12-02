@@ -1,4 +1,4 @@
-# Writing Your Weekly Report
+# Writing Your Reports
 
 **Distributed Systems & Edge Architectures (TEIBM1A)**
 
@@ -18,11 +18,12 @@ This guide explains what goes in each section, and what usually goes wrong.
 - **Use AI tools — and say how** in §6.
 - About **one to two pages** per week is right. Longer is not better.
 
-### Is the checkpoint report one big combined report?
+### Two kinds of report
 
-**No.** At a checkpoint you do not write anything new. Your PDF is simply your weekly reports, one after another, plus `model-spec.md` — see [CHECKPOINT_SUBMISSION.md](CHECKPOINT_SUBMISSION.md). Each week is read separately.
+- **Weekly reports** — one per week, written that week, each standing on its own. Sections 2–8 of this guide.
+- **An integrated report** — *optional.* At a checkpoint, you may also bring the weekly reports together into one account of your system, for example with the help of an AI tool. Section 9.
 
-The one document that pulls the weeks together is **`model-spec.md`**. That is where your understanding of the whole system grows from week to week.
+Both are accepted. Your checkpoint PDF contains your weekly reports, plus the integrated report if you wrote one — see [CHECKPOINT_SUBMISSION.md](CHECKPOINT_SUBMISSION.md).
 
 ---
 
@@ -277,4 +278,44 @@ For **every week** in the checkpoint:
 - [ ] §6 names both members with their GitHub usernames, and says how AI was used (or "none")
 - [ ] Open the file **on GitHub** and check it renders — broken tables and missing images show up there
 
-Then follow [CHECKPOINT_SUBMISSION.md](CHECKPOINT_SUBMISSION.md) to tag and build the PDF.
+Then, if you want, write an integrated report (section 9), and follow [CHECKPOINT_SUBMISSION.md](CHECKPOINT_SUBMISSION.md) to tag and build the PDF.
+
+---
+
+## 9 · An integrated report — optional, and in your own form
+
+At a checkpoint, you may also write **one integrated report** that brings the weeks together into a single account of your system — for Checkpoint 1, `cp1-report.md` in the root of your repository. **Both ways are accepted:** your weekly reports on their own, or the weekly reports plus an integrated report. The form is up to you.
+
+If you write one, **an AI tool is a natural way to do the fusing** — and a realistic exercise in using one well. It saves real time, *if* you check what it produces.
+
+### What makes it worth writing
+
+The best integrated reports do more than shorten five weeks into one. They show how the weeks **connect** — how what you measured in one week changed what you could claim in another. One thread you could follow:
+
+> *Pico A and Pico B report two different values for the same thing. What can your system tell you about which one came first, whether one is stale or was lost, and which one to keep — and what can it not tell you?*
+
+You do not have to use this question. Any account that connects your results across the weeks, and is honest about what your system can and cannot do in the real world, is what is wanted.
+
+### A few things that matter
+
+- **Every number must be real.** It should come from one of your weekly reports or evidence files. Tagging numbers with their week, like `38 ppm [W3]`, makes this easy to check — for you as much as for the reader.
+- **AI tools fill gaps with plausible inventions.** If the AI adds a number or a claim that is not in your reports, remove it.
+- **The understanding must be yours.** AI can help you organise and phrase; every claim must be one you can explain.
+- **Say how you used the AI** — what you asked, what you changed, and what it got wrong.
+
+### A starting prompt, if you want one
+
+```text
+Below are five weekly lab reports and the current model specification
+from our distributed-systems course project: two Raspberry Pi Pico 2 W
+sensor nodes and one Raspberry Pi Zero 2 W gateway running an MQTT broker.
+
+Help us draft one integrated report that shows how the five weeks connect.
+Use ONLY facts and numbers that appear in the text below — do not add data.
+After every number, write the week it came from, e.g. [W3]. If something
+is missing, write [MISSING] instead of guessing.
+
+<paste the five reports and model-spec.md>
+```
+
+A useful second step: write your own key paragraph first, then ask the AI to *critique* it — "What is missing? Which claim is not supported by our data?" — and decide yourselves which suggestions to take.

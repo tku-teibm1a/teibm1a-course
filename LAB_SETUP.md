@@ -146,6 +146,8 @@ You have one kit between you, so usually one of you holds the hardware. That is 
 
 ## 8 · Getting help
 
+**AI tools are a good first stop** — paste the exact error, your code, and the board name (*Pico 2 W, MicroPython* or *Pi Zero 2 W, Raspberry Pi OS*). Then check the answer against the guide or the documentation: AI tools are often wrong about pins and firmware. See the [Report Guide](REPORT_GUIDE.md) §4.
+
 Bring your questions to class. **You do not need to bring the hardware.** Bring what lets someone help you:
 
 - the exact error message, copied — not a description of it

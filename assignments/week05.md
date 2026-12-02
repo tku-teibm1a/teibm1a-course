@@ -1,6 +1,6 @@
 # Week 05 — Three Nodes and a Broker
 
-**In class:** 1 hour · **Outside class:** ~1 hour · **Covered by:** Checkpoint 1
+**Time:** about 2 hours, in two sittings · **Where:** anywhere with a table and a power outlet — see [LAB_SETUP.md](../LAB_SETUP.md) · **Covered by:** Checkpoint 1
 
 Until now you had wires between pairs of devices. After today you have something that deserves to be called a system — with one component at its centre that everything depends on.
 
@@ -20,9 +20,9 @@ Until now you had wires between pairs of devices. After today you have something
 
 | Task | When | Budget |
 |---|---|---|
-| Broker install and local test | In class | ~20 min |
-| Both Picos publishing, Pi Zero subscribing | In class | ~40 min |
-| Three experiments + write-up | After class | ~60 min |
+| Broker install and local test | Sitting 1 | ~20 min |
+| Both Picos publishing, Pi Zero subscribing | Sitting 1 | ~40 min |
+| Three experiments + write-up | Sitting 2 | ~60 min |
 | I²C sensors | Optional | ~45 min |
 
 The three experiments are what is assessed. If time runs out, **skip the I²C sensors, not the experiments** — and say in your report that you did.

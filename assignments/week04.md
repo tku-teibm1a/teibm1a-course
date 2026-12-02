@@ -1,6 +1,6 @@
 # Week 04 — The First Connection
 
-**Before class:** ~45 min · **In class:** 1 hour · **Outside class:** ~1 hour · **Covered by:** Checkpoint 1
+**Time:** ~45 min of preparation, then about 2 hours · **Where:** anywhere with a table and a power outlet — see [LAB_SETUP.md](../LAB_SETUP.md) · **Covered by:** Checkpoint 1
 
 Your nodes finally talk. You will run the same exchange over a **wired serial link** and over **Wi-Fi**, and measure how differently the two behave.
 
@@ -21,10 +21,10 @@ Your nodes finally talk. You will run the same exchange over a **wired serial li
 
 | Task | When | Budget |
 |---|---|---|
-| Pi Zero bring-up (§4) | Before class | ~45 min |
-| Wired serial link (§6) | In class | ~30 min |
-| Wi-Fi link (§7) | In class | ~30 min |
-| Three experiments + write-up (§9) | After class | ~60 min |
+| Pi Zero bring-up (§4) | First | ~45 min |
+| Wired serial link (§6) | Sitting 1 | ~30 min |
+| Wi-Fi link (§7) | Sitting 1 | ~30 min |
+| Three experiments + write-up (§9) | Sitting 2 | ~60 min |
 
 If the core is not done, **stop and say so in your report** — where you got to, what you tried, where your understanding ran out. That is worth marks. Working silently until 2 a.m. is not.
 

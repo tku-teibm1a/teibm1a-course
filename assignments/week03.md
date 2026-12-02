@@ -1,6 +1,6 @@
 # Week 03 — Two Clocks, No Agreement
 
-**In class:** 1 hour · **Outside class:** ~1 hour 10 min · **Covered by:** Checkpoint 1
+**Time:** about 2 hours 10 min, in two sittings · **Where:** anywhere with a table and a power outlet — see [LAB_SETUP.md](../LAB_SETUP.md) · **Covered by:** Checkpoint 1
 
 Both Picos watch the same physical event — a single PIR sensor, wired to both. Each records its own timestamp, with no communication of any kind between them. Afterwards you compare the two logs and measure how far apart they are.
 
@@ -21,11 +21,11 @@ Still no network. When the disagreement appears, there is nothing to blame it on
 
 | Task | When | Budget |
 |---|---|---|
-| PIR wiring, interrupt capture, logging to flash | In class | ~45 min |
-| Start the run on both boards | In class | ~15 min |
+| PIR wiring, interrupt capture, logging to flash | Sitting 1 | ~45 min |
+| Start the run on both boards | Sitting 1 | ~15 min |
 | The 20–30 minute run itself | Unattended | none of your time |
-| Read out both logs, align, plot | After class | ~40 min |
-| Write-up and model spec update | After class | ~30 min |
+| Read out both logs, align, plot | Sitting 2 | ~40 min |
+| Write-up and model spec update | Sitting 2 | ~30 min |
 
 The run is **unattended**. Trigger an event every few minutes and do something else in between — you are not expected to watch a sensor for half an hour.
 
