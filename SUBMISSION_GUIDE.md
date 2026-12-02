@@ -96,7 +96,7 @@ Sections 2 and 3 are the heart of the report. Section 1 should be short.
 |---|---|---|
 | **Data file** | The default for almost every week | Raw logs, measurements, timing records. Commit the actual file. |
 | **Photo** | Confirming a physical setup | One photo is enough. Make the wiring visible. |
-| **Video** | Only Weeks 8, 13, and the final showcase | Behaviour that unfolds over time — a node failing, a system degrading. Keep it under 60 seconds. |
+| **Video** | Only Weeks 8, 13, and the final showcase | Behaviour that unfolds over time — a node failing, a system degrading. Keep it short; each guide gives the limit. |
 
 **"It worked" is not evidence.** A claim with no data behind it scores zero on that criterion, even if the claim is true.
 
@@ -116,7 +116,7 @@ Your repository is reviewed four times. Between checkpoints you are expected to 
 | **CP1** | 7 | Weeks 2–6 | 14% |
 | **CP2** | 11 | Weeks 8–10 | 13% |
 | **CP3** | 13 | Weeks 12–13 | 13% |
-| Final | 16 | Whole semester + showcase | Final project (40%) |
+| Final | 16 | Showcase + final report — see [final-project.md](final-project.md) | Final project (40%) |
 
 The Week 4 health check exists to catch teams who are stuck or who have not started. It costs you nothing and may save you a great deal.
 

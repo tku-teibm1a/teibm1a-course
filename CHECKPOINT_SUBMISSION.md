@@ -13,7 +13,7 @@ Your weekly work lives in GitHub. **Marks are recorded in iClass.** At each chec
 | Every week | **GitHub** | Commit and push as you work. Nothing goes to iClass. |
 | At CP1, CP2, CP3 | **GitHub** + **iClass** | Tag your repository, then upload one PDF to iClass. |
 
-Nothing else is submitted through iClass. The final project is submitted separately; details are announced in Week 14.
+Nothing else is submitted through iClass. The final report is submitted the same way, with the tag `final` — see [final-project.md](final-project.md).
 
 ---
 

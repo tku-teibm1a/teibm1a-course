@@ -33,9 +33,10 @@ This repository holds everything you need for the practical side of the course: 
 | 10 | Aligning the clocks | [week10.md](assignments/week10.md) |
 | 11 | Short lecture, no lab — time for Checkpoint 2 | — |
 | 12 | Where should inference run? | [week12.md](assignments/week12.md) |
-| 13 | Resilience and integration | *published in Week 13* |
+| 13 | When several things fail at once | [week13.md](assignments/week13.md) |
+| 14–16 | Final project — proposal, design review, showcase | [final-project.md](final-project.md) |
 
-Week 7 is Checkpoint 1 — a review of Weeks 2 to 6, with no new lab.
+Week 7 is Checkpoint 1 — a review of Weeks 2 to 6, with no new lab. Week 13 is the last lab; from Week 14 the class time is for your final project.
 
 ---
 
@@ -49,9 +50,9 @@ Your repository is reviewed four times. Weekly work is never uploaded anywhere �
 | **CP1** | 7 | Weeks 2–6 | 14% |
 | **CP2** | 11 | Weeks 8–10 | 13% |
 | **CP3** | 13 | Weeks 12–13 | 13% |
-| Final project | 16 | Showcase | 40% |
+| Final project | 16 | Showcase and final report — see [final-project.md](final-project.md) | 40% |
 
-Each checkpoint closes at **23:59 on the Tuesday** after that week — the day before the next class.
+Each checkpoint closes at **23:59 on the Tuesday** after that week — the day before the next class. The final report closes at **23:59 on Tuesday 12 January**.
 
 ---
 

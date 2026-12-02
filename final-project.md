@@ -1,0 +1,110 @@
+# Final Project
+
+**Weight:** 40% of the course · **Team:** your existing team of two · **Where it lives:** a `project/` folder in your team repository
+
+From Week 14 there is no new theory. The class time is for building your project, and for us to see it.
+
+---
+
+## 1 · What to build
+
+**A working multi-node edge system, on your own cluster.**
+
+You may build on your weekly labs — the Week 13 system is a natural starting point — or do something new. Either is fine. What matters is that by the Final Showcase your team can do four things:
+
+| | By the showcase, you can… |
+|---|---|
+| **State** | your system's model assumptions: timing, failures, channels |
+| **Justify** | your design choices with your own measurements |
+| **Show** | what happens when a node fails |
+| **Defend** | where each computation runs, and what happens when that place is unreachable |
+
+### The minimum
+
+- **At least two nodes cooperating over a network.** For example, a Pico and the Pi Zero; the laptop may be a third.
+- **Something sensed and something decided at the edge** — a count, an alert, a classification, a control action.
+- **At least one failure handled visibly.** When a node is unplugged, the system keeps doing something useful, and says that it is degraded.
+- **At least one trade-off measured.** For example, latency against accuracy, frame size against detection rate, timeout against false alarms, or sampling rate against power.
+
+Meeting the minimum, well explained, is a full-mark project. A bigger system is not a better one if you cannot explain it.
+
+### Use what is in your kit
+
+Pi Zero 2 W, two Pico 2 W, the camera, the sensor kit (temperature/humidity, ultrasonic, ambient light, pressure, PIR), the ADC board, and your laptop. You may add your own parts, but the project must not depend on equipment the course did not provide unless you can bring it to the showcase yourselves.
+
+---
+
+## 2 · Ideas, if you need one
+
+| Idea | Nodes | What makes it a distributed-systems project |
+|---|---|---|
+| **Room occupancy counter** | PIR on a Pico, camera on the Pi Zero, laptop | Week 13 extended: what to do when the camera or the laptop is gone |
+| **Doorway direction counter** | Two sensors (PIR and ultrasonic) on two Picos | Which sensor fired first? Needs aligned clocks (Week 10) and a known resolution (Week 3) |
+| **Environment monitor with alerts** | Sensors on both Picos, Pi Zero as gateway | Fusing readings with different timestamps; stale values (Week 5); deciding when a sensor is dead (Week 8) |
+| **Parking-space monitor** | Ultrasonic on a Pico, camera to confirm | A cheap sensor triggers an expensive check (Week 12) — what if they disagree? |
+| **No single point of failure** | Both Picos and the Pi Zero | Any node can take over as the aggregator (Week 9); show the hand-over live |
+| **Your own idea** | — | Anything that meets §1. Ask in Week 14 if you are unsure |
+
+---
+
+## 3 · Milestones
+
+| When | What | Graded? |
+|---|---|---|
+| **Week 14 · Wed 16 Dec** | **Proposal** — in class, about 5 minutes per team | No — feedback only, but required |
+| **Week 15 · Tue 22 Dec, 23:59** | **Design review** — written, `project/design.md` in your repo. No presentation; Week 15's class time is for building | No — feedback only, but required |
+| **Week 16 · Wed 30 Dec** | **Final Showcase** — in class, live | **Yes — 50%** |
+| **Tue 12 Jan, 23:59** | **Final report** — `project/report.md`, tag `final`, PDF to iClass | **Yes — 50%** |
+
+### Week 14 — Proposal
+
+About 5 minutes per team, with up to 4 slides. Answer three questions:
+
+1. What does your system sense, and what does it decide?
+2. Where does each step run, and why?
+3. What happens when one node disappears?
+
+Add what you will **demonstrate** at the showcase, and the **biggest risk** — the part you are least sure you can make work. Commit the slides, or a short `project/proposal.md`, before class.
+
+### Week 15 — Design review (written)
+
+`project/design.md`, about one page:
+
+- an architecture diagram — nodes, links, and what runs where
+- your model assumptions for the project — timing, failures, channels, placement
+- what already works, with one piece of evidence (a log, a measurement, a photo)
+- what is left, and what you will drop if time runs short
+
+You will get written feedback. Use the class time to build.
+
+---
+
+## 4 · The Final Showcase (Week 16)
+
+About **8 minutes per team**: show the system working, then **fail a node in front of us** and show what the system does.
+
+**A live demo is best.** The classroom has few power outlets and a shared network, so prepare for it:
+
+- Arrive with everything **already set up and booted**. Power the Picos and the Pi Zero from power banks if you can.
+- Know your Pi Zero's address on the classroom network before you start.
+- **A backup video is required.** Commit a video of under 3 minutes to `project/evidence/` **before** the showcase, showing the same demo, including the failure. If the live demo fails, we play the video.
+- Screenshots are a last resort: they cannot show that the system really runs.
+
+Scoring is done on the day, and cannot be made up later.
+
+---
+
+## 5 · The final report
+
+`project/report.md`, in English, using the same six sections as your weekly reports:
+
+1. **What we built** — the system, with the architecture diagram
+2. **Evidence** — your measurements, including the trade-off from §1, and the failure from the showcase
+3. **The question** — *What does your system promise, under which assumptions, and what does it give up when a node fails?*
+4. **Model spec** — the project's model assumptions
+5. **Problems and reflection** — what went wrong, and what you changed because of it
+6. **Who did what, and how you used AI**
+
+Code and evidence go in `project/`. Tag the repository `final`, and upload one PDF to iClass in the usual way — see [CHECKPOINT_SUBMISSION.md](CHECKPOINT_SUBMISSION.md), with `final` in place of `cpN`.
+
+**Commit as you go, under your own accounts.** As at every checkpoint, the history should show both members working through the weeks, not one large commit at the end.
