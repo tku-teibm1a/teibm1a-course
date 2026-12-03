@@ -50,9 +50,22 @@ Your repository is reviewed four times. Weekly work is never uploaded anywhere �
 | **CP1** | 7 | Weeks 2–6 | 14% |
 | **CP2** | 11 | Weeks 8–10 | 13% |
 | **CP3** | 13 | Weeks 12–13 | 13% |
-| Final project | 16 | Showcase and final report — see [final-project.md](final-project.md) | 40% |
+| Final project | 14–16 | Showcase and final report — see [final-project.md](final-project.md) | 40% |
 
 Each checkpoint closes at **23:59 on the Tuesday** after that week — the day before the next class. The final report closes at **23:59 on Tuesday 12 January**.
+
+### Key dates for the rest of the term
+
+| Date | What |
+|---|---|
+| Wed 9 Dec · Week 13 | Last lab — [week13.md](assignments/week13.md) |
+| **Tue 15 Dec, 23:59** | **Checkpoint 3 closes** — Weeks 12–13, tag `cp3` |
+| Wed 16 Dec · Week 14 | Project proposal, in class (about 5 minutes per team) |
+| **Tue 22 Dec, 23:59** | **Design review** — written, `project/design.md` |
+| Wed 23 Dec · Week 15 | No presentations — class time for building |
+| **Wed 30 Dec · Week 16** | **Final Showcase**, in class — our last class on campus |
+| Weeks 17–18 | Online: paper reading — details announced later |
+| **Tue 12 Jan, 23:59** | **Final report** — tag `final`, PDF to iClass |
 
 ---
 
