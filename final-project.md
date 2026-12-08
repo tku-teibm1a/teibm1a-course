@@ -49,6 +49,14 @@ Pi Zero 2 W, two Pico 2 W, the camera, the sensor kit (temperature/humidity, ult
 
 ## 3 · Milestones
 
+**Use the templates.** Each written milestone has a template in [`templates/project/`](templates/project/): copy it into a `project/` folder in your team repository and fill it in.
+
+| Template | Copy to | For |
+|---|---|---|
+| [proposal.md](templates/project/proposal.md) | `project/proposal.md` | Week 14 proposal |
+| [design.md](templates/project/design.md) | `project/design.md` | Week 15 design review |
+| [report.md](templates/project/report.md) | `project/report.md` | Final report |
+
 | When | What | Graded? |
 |---|---|---|
 | **Week 14 · Wed 16 Dec** | **Proposal** — in class, about 5 minutes per team | No — feedback only, but required |

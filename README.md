@@ -67,6 +67,8 @@ Each checkpoint closes at **23:59 on the Tuesday** after that week — the day b
 | Weeks 17–18 | Online: paper reading — details announced later |
 | **Tue 12 Jan, 23:59** | **Final report** — tag `final`, PDF to iClass |
 
+Templates for the proposal, the design review and the final report are in [`templates/project/`](templates/project/).
+
 ---
 
 ## The three rules that matter most
