@@ -45,6 +45,15 @@ Pi Zero 2 W, two Pico 2 W, the camera, the sensor kit (temperature/humidity, ult
 | **No single point of failure** | Both Picos and the Pi Zero | Any node can take over as the aggregator (Week 9); show the hand-over live |
 | **Your own idea** | — | Anything that meets §1. Ask in Week 14 if you are unsure |
 
+### How to think about your project
+
+1. **Start from a situation, not a technology.** Name a place, a person, and a decision they make — "students deciding whether to walk to the study room", not "a project with MQTT". The decision tells you what accuracy matters, how fast the answer must be, and what a wrong answer costs.
+2. **Ask why it belongs at the edge.** Must it react fast (Week 12)? Keep working without the internet (Week 13)? Keep raw data local (Week 12)? Combine two nodes' views of the same event (Weeks 3, 10)? Let one node take over from another (Weeks 8, 9)? Each "yes" is a part of the course your project will use.
+3. **Pick one trade-off to measure.** Frame size against detection rate, timeout against false alarms, sampling rate against freshness, checkpoint interval against loss. That measurement becomes §2.1 of your final report.
+4. **Build in three stages.** First *it works*: the simplest path from sensing to a report. Then *it fails well*: unplug each node, make the system degrade and say so. Then *it is measured*. Most projects that go wrong skip the first stage.
+
+**One idea, thought through.** Students walk to a study room and find it full; the decision is "is it worth walking there now?" A PIR on a Pico and the camera count people; the laptop counts, falling back to the Pi Zero; only the count leaves the room. With no laptop, the count is slower and marked; with no camera, the answer is *unknown*, never *free*. The trade-off measured: frame size 640 vs 320 pixels, counting time against people missed, at three distances. At the showcase: stop the camera script, and the display changes to *unknown*. That is the Week 13 lab plus one decision, one display and one measurement — a project can be this small.
+
 ---
 
 ## 3 · Milestones
