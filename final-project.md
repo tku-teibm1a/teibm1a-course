@@ -98,7 +98,7 @@ You will get written feedback. Use the class time to build.
 
 ## 4 · The Final Showcase (Week 16)
 
-About **8 minutes per team**: show the system working, then **fail a node in front of us** and show what the system does.
+About **15 minutes per team**, including about 3 minutes for questions: explain the situation and your architecture, show the system working, then **fail a node in front of us** and show what the system does, and present your measured trade-off.
 
 **A live demo is best.** The classroom has few power outlets and a shared network, so prepare for it:
 
