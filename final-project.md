@@ -70,8 +70,8 @@ Pi Zero 2 W, two Pico 2 W, the camera, the sensor kit (temperature/humidity, ult
 |---|---|---|
 | **Week 14 · Wed 16 Dec** | **Proposal** — in class, about 5 minutes per team | No — feedback only, but required |
 | **Week 15 · Tue 22 Dec, 23:59** | **Design review** — written, `project/design.md` in your repo. No presentation; Week 15's class time is for building | No — feedback only, but required |
-| **Week 16 · Wed 30 Dec** | **Final Showcase** — in class, live | **Yes — 50%** |
-| **Tue 12 Jan, 23:59** | **Final report** — `project/report.md`, tag `final`, PDF to iClass | **Yes — 50%** |
+| **Week 16 · Wed 30 Dec** | **Final Showcase** — in class, live | **Yes — this is your project score** |
+| **Tue 12 Jan, 23:59** | **Final version on GitHub** — code, logs and `project/report.md`, tag `final`. No PDF on iClass | **It can raise your score** |
 
 ### Week 14 — Proposal
 
@@ -107,11 +107,15 @@ About **15 minutes per team**, including a few minutes of feedback on your desig
 - **A backup video is required.** Commit a video of under 3 minutes to `project/evidence/` **before** the showcase, showing the same demo, including the failure. If the live demo fails, we play the video.
 - Screenshots are a last resort: they cannot show that the system really runs.
 
-Scoring is done on the day, and cannot be made up later.
+**Your score is decided on the day.** It can still go **up**: improve your project and push it by **Tuesday 12 January, 23:59** — see §5.
 
 ---
 
-## 5 · The final report
+## 5 · The final version, and raising your score
+
+Push your final version to GitHub by **23:59, Tuesday 12 January**, and tag it `final`. **You do not need to upload a PDF to iClass.** Work that improves the project after the showcase can raise your score: fixing a problem we discussed, adding a missing measurement, or completing the report. List what you changed at the top of `project/report.md`, so it is easy to find.
+
+### The report
 
 `project/report.md`, in English, using the same six sections as your weekly reports:
 
@@ -122,6 +126,6 @@ Scoring is done on the day, and cannot be made up later.
 5. **Problems and reflection** — what went wrong, and what you changed because of it
 6. **Who did what, and how you used AI**
 
-Code and evidence go in `project/`. Tag the repository `final`, and upload one PDF to iClass in the usual way — see [CHECKPOINT_SUBMISSION.md](CHECKPOINT_SUBMISSION.md), with `final` in place of `cpN`.
+Code and evidence go in `project/`. Check that the code in the repository is the version you actually run.
 
 **Commit as you go, under your own accounts.** As at every checkpoint, the history should show both members working through the weeks, not one large commit at the end.

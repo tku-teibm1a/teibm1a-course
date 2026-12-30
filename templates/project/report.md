@@ -1,6 +1,6 @@
 # Final Report — Team NN
 
-> Copy this file to `project/report.md` and replace every *italic* line. Due **23:59, Tuesday 12 January**: tag the repository `final`, and upload one PDF to iClass with the usual cover (every member's name, student ID and GitHub username). Write in English. There is no word limit; **1,500–3,000 words** is typical. Every number must come from a file in `project/evidence/`.
+> Copy this file to `project/report.md` and replace every *italic* line. Due **23:59, Tuesday 12 January**: push it to GitHub and tag the repository `final`. No PDF on iClass is needed. Write in English. There is no word limit; **1,500–3,000 words** is typical. Every number must come from a file in `project/evidence/`.
 
 | Name | Student ID | GitHub |
 |---|---|---|
